@@ -26,10 +26,8 @@
     "title": "The Cube 4.0.01",
     "message": "Important update available. Please install the latest release.",
     "releaseNotes": [
-      "Downloads reliability improvements.",
-      "Smoother playback across varying network conditions.",
-      "UI refinements.",
-      "Security and app-integrity improvements."
+      "Payment path fix.",
+      "premium fix."
     ],
     "platforms": {
       "androidPhone": {
