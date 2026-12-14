@@ -97,7 +97,7 @@
       {
         "id": "free-viewing-account-update-v3-0-26-costs-home",
         "type": "news",
-        "enabled": false,
+        "enabled": true,
         "title": "Join Premium",
         "message": "thank you",
         "imageUrl": "https://cdn.mos.cms.futurecdn.net/eFzDP4gpMLiwsJd56wghVH.jpg",
