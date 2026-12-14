@@ -19,30 +19,30 @@
     "enabled": true,
     "checkOnLaunch": true,
     "checkIntervalHours": 1,
-    "latestVersionCode": 40003,
+    "latestVersionCode": 40002,
     "minimumSupportedVersionCode": 20067,
-    "latestVersionName": "4.0.03",
+    "latestVersionName": "4.0.02",
     "forceUpdate": true,
-    "title": "The Cube 4.0.03",
-    "message": "A fresh look, smoother playback and better episode tracking.",
+    "title": "The Cube 4.0.02",
+    "message": "Important update available. Please install the latest release.",
     "releaseNotes": [
-      "Refreshed browsing, profiles, Settings and Asian Drama.",
-      "Improved playback, audio and subtitle controls.",
-      "More accurate Continue Watching and release dates.",
-      "Added Chinese, Malay and Russian."
+      "Premium recovery pass options.",
+      "You can now pay for premium.",
+      "Playback startup and audio selection improvements.",
+      "Library sync and subtitle preference refinements."
     ],
     "platforms": {
       "androidPhone": {
         "enabled": true,
-        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.03/app-release.apk",
-        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.03/the-cube-v4.0.03.apk",
-        "sha256": "b1543117d8d3c7a7047c81735554f901e9e12ec9c62e6c01d0815f62f43afda0"
+        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.02/app-release.apk",
+        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.02/the-cube-v4.0.02.apk",
+        "sha256": "770be8eaa179185bb6ebd755c869ee11198fd3456adf20670ac9c173e80cd432"
       },
       "androidTv": {
         "enabled": true,
-        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.03/app-release.apk",
-        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.03/the-cube-v4.0.03.apk",
-        "sha256": "b1543117d8d3c7a7047c81735554f901e9e12ec9c62e6c01d0815f62f43afda0"
+        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.02/app-release.apk",
+        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.02/the-cube-v4.0.02.apk",
+        "sha256": "770be8eaa179185bb6ebd755c869ee11198fd3456adf20670ac9c173e80cd432"
       }
     }
   },
@@ -59,7 +59,7 @@
         "message": "You're using an outdated The Cube build. Update now so playback, subtitles, Premium status, account sync, and future updates continue working correctly",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYZQ5-bw5hHyhdsfAx8zIUTXPkCZ0kaYSaILMv0wgYQw&s=10",
         "actionLabel": "Update Now",
-        "actionUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.03/app-release.apk",
+        "actionUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.02/app-release.apk",
         "dismissible": true,
         "showOnce": false,
         "priority": 100,
