@@ -80,18 +80,18 @@
         "premiumOnly": false
       },
       {
-        "id": "free-account-update-v3-0-26-all-viewers-2",
-        "type": "notice",
-        "enabled": false,
+        "id": "why-premium-popup-v4-0-02",
+        "type": "announce popup",
+        "enabled": true,
         "title": "Why Premium is $6 ❤️",
-        "message": "The Cube is independently maintained, and keeping accounts running uses real resources for server requests, syncing, libraries, Continue Watching, databases, subtitles and other services. Premium is $6 for 2 months...about $3 per month. I keep the price low so it stays affordable while still helping cover the infrastructure behind The Cube and keeping the service stable. Your support also allows me to continue maintaining and improving the app.",
+        "message": "The Cube is independently maintained, and keeping accounts running uses real resources for server requests, syncing, libraries, Continue Watching, databases, subtitles and other services. Premium is $6 for 2 months, about $3 per month. I keep the price low so it stays affordable while still helping cover the infrastructure behind The Cube and keeping the service stable. Your support also allows me to continue maintaining and improving the app.",
         "imageUrl": "https://cdn.mos.cms.futurecdn.net/eFzDP4gpMLiwsJd56wghVH.jpg",
         "actionLabel": "Get 2 Months Premium",
         "actionUrl": "https://www.chaime.co.ke/forthalgorith/membership",
         "dismissible": true,
         "showOnce": false,
         "priority": 40,
-        "minVersionCode": 20077,
+        "minVersionCode": 40002,
         "nonPremiumOnly": true
       },
       {
