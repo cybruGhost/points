@@ -19,29 +19,28 @@
     "enabled": true,
     "checkOnLaunch": true,
     "checkIntervalHours": 1,
-    "latestVersionCode": 40004,
+    "latestVersionCode": 40005,
     "minimumSupportedVersionCode": 20067,
-    "latestVersionName": "4.0.04",
+    "latestVersionName": "4.0.05",
     "forceUpdate": true,
-    "title": "The Cube 4.0.04",
-    "message": "Home banner timing, Fire TV remote, and TV browse grids fixed.",
+    "title": "The Cube 4.0.05",
+    "message": "Referral rewards and Movy playback are here.",
     "releaseNotes": [
-      "Home banner slides now advance at the right pace on phones and tablets.",
-      "Fire TV remote focus no longer freezes after Back.",
-      "TV network, studio and See All pages show seven smaller cards per row."
+      "Refer friends to earn Premium; track progress in Settings. Available in all 10 app languages.",
+      "Movy playback restored with Dallas and faster source results."
     ],
     "platforms": {
       "androidPhone": {
         "enabled": true,
-        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.04/app-release.apk",
-        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.04/the-cube-v4.0.04.apk",
-        "sha256": "f940f5316c9fa1593d27321d20400e9e3307d7d400ef1d543ced78ea4443c9a3"
+        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.05/app-release.apk",
+        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.05/the-cube-v4.0.05.apk",
+        "sha256": "eb59b4e6208122733a22c2cc077090439f3d0c0cd438186f70ae67e771fa93cb"
       },
       "androidTv": {
         "enabled": true,
-        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.04/app-release.apk",
-        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.04/the-cube-v4.0.04.apk",
-        "sha256": "f940f5316c9fa1593d27321d20400e9e3307d7d400ef1d543ced78ea4443c9a3"
+        "apkUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.05/app-release.apk",
+        "fallbackUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.05/the-cube-v4.0.05.apk",
+        "sha256": "eb59b4e6208122733a22c2cc077090439f3d0c0cd438186f70ae67e771fa93cb"
       }
     }
   },
@@ -58,7 +57,7 @@
         "message": "You're using an outdated The Cube build. Update now so playback, subtitles, Premium status, account sync, and future updates continue working correctly",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYZQ5-bw5hHyhdsfAx8zIUTXPkCZ0kaYSaILMv0wgYQw&s=10",
         "actionLabel": "Update Now",
-        "actionUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.04/app-release.apk",
+        "actionUrl": "https://github.com/cybruGhost/cube/releases/download/v4.0.05/app-release.apk",
         "dismissible": true,
         "showOnce": false,
         "priority": 100,
