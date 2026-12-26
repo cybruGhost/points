@@ -81,7 +81,7 @@
         "id": "why-premium-popup-v4-0-02",
         "type": "announce popup",
         "enabled": true,
-        "title": "Temporary free-user Player limits 🚧",
+        "title": "Temporary free-user Player limits",
        "message": "Due to high server usage, All player controls for free users are temporarily limited until December 29. This will help us maintain server stability while we ensure the infrastructure is healthy. Thank you for your patience and understanding.",
         "imageUrl": "https://cdn.mos.cms.futurecdn.net/eFzDP4gpMLiwsJd56wghVH.jpg",
         "actionLabel": "Get 2 Months Premium",
