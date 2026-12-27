@@ -82,7 +82,7 @@
         "type": "announce popup",
         "enabled": true,
         "title": "Temporary free-user Player limits",
-       "message": "Due to high server usage, All player controls for free users are temporarily limited ,Premium users are not affected. This will help us maintain server stability while we ensure the infrastructure is healthy. Thank you for your patience and understanding.premium is 5$",
+       "message": "Due to high server usage, All player controls for free users are temporarily limited until 30th dec ,Premium users are not affected. This will help us maintain server stability while we ensure the infrastructure is healthy. Thank you for your patience and understanding.premium is 5$",
         "imageUrl": "https://cdn.mos.cms.futurecdn.net/eFzDP4gpMLiwsJd56wghVH.jpg",
         "actionLabel": "Upgrade to Premium",
         "actionUrl": "https://www.chaime.co.ke/forthalgorith/membership",
