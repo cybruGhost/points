@@ -6,7 +6,7 @@
     "environment": "production",
     "configEnabled": true,
     "maintenanceMode": false,
-    "maintenanceMessage": "uhff..The Cube is too hot. Please try again shortly.Under 30 min maintenance, You may also opt to support the servers with a donation.",
+    "maintenanceMessage": "uhff..Server run into an issue... Please check back shortly, in the meantime checkout our passes.",
     "maintenanceUrl": "https://www.chaime.co.ke/forthalgorith/membership",
     "blockUnauthorizedBuilds": true,
     "allowedSigningCertificateSha256": [
