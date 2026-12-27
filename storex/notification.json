@@ -5,7 +5,7 @@
     "packageName": "com.thecube",
     "environment": "production",
     "configEnabled": true,
-    "maintenanceMode": true,
+    "maintenanceMode": false,
     "maintenanceMessage": "uhff..Server run into an issue... Please check back shortly, in the meantime checkout our pass link.",
     "maintenanceUrl": "https://www.chaime.co.ke/forthalgorith/membership",
     "blockUnauthorizedBuilds": true,
