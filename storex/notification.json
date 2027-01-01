@@ -80,7 +80,7 @@
       {
         "id": "why-premium-popup-v4-0-02",
         "type": "announce popup",
-        "enabled": true,
+        "enabled": false,
         "title": "Support the Servers. Get Premium",
        "message": "Our servers have experienced high usage, putting pressure on the infrastructure. The good news is that server stability has now been restored, and free users can continue enjoying the app. If you'd like to help us maintain and improve the servers, you can support the project for just $5 and receive Premium access in return. Your support helps keep the app running smoothly for everyone. Thank you for being part of Cube",
         "imageUrl": "https://cdn.mos.cms.futurecdn.net/eFzDP4gpMLiwsJd56wghVH.jpg",
